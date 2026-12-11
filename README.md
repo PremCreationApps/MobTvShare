@@ -68,7 +68,7 @@ https://premcreationapps.github.io/Prem-Creation
 
 Read our privacy policy
 
-MobTvShare Privacy Policy: https://prem-creation-apps-store.blogspot.com/p/castmivo-privacy-policy.html
+MobTvShare Privacy Policy: https://prem-creation-apps-store.blogspot.com/p/mobtvshare-privacy-policy.html
 
 ## 👨‍💻 Developer
 
